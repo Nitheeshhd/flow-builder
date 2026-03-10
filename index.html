@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Flow Builder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Flow Builder</h2>
+
+<button onclick="addNode('rectangle')">Rectangle</button> <button onclick="addNode('diamond')">Decision</button> <button onclick="addNode('circle')">Start / End</button> <button onclick="clearFlow()">Clear Flow</button>
+
+<div id="canvas">
+
+<svg id="connections"></svg>
+
+</div>
+
+<h3>Flow JSON</h3>
+<pre id="jsonOutput"></pre>
+
+<script src="script.js"></script>
+
+</body>
+</html>
